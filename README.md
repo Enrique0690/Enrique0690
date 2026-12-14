@@ -17,6 +17,7 @@ Ingeniero en Tecnologías de la Información, de Esmeraldas, Ecuador 🇪🇨. D
 
 - 🖥️ **Kiosco de autoservicio:** hecho desde cero para web, escritorio y Android.
 - 🧾 **Ventas con varios RUC:** modelo de datos, reglas y conector para facturar una venta en varios RUC, dentro de la facturación electrónica del SRI.
+- 🔧 **Bujía:** agenda y seguimiento de carros para talleres mecánicos. [Demo](https://bujia-taller.vercel.app) · [Código](https://github.com/Enrique0690/bujia-demo)
 - 🤖 **Automatización con IA:** agentes que me apoyan en tareas de desarrollo y soporte, siempre con aprobación humana.
 
 > La mayor parte de mi trabajo está en repositorios privados de empresa, por eso aquí verás poca actividad.
